@@ -38,6 +38,8 @@ Desde la terminal debes ejecutar estos comandos en una carpeta libre de archivos
    ```bash
    pip install -r dependences.txt
 
+O [Descarga](https://github.com/aagustinlu/MentorIA/archive/refs/heads/main.zip) y descomprime el ZIP mediante la página de Git Hub
+
 ## Uso
 
 Una vez que hayas instalado correctamente y sin errores, debes ejecutar el archivo main.py para utilizar el programa.
