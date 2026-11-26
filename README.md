@@ -1,4 +1,4 @@
-# MentorIA
+# [MentorIA] (https://sites.google.com/view/wiki-mentoria/full-page-embed)
 
 Transforma cualquier tema en un curso estructurado al instante. Escribes lo que quieres aprender mediante un prompt y MentorIA diseña una ruta a medida, dividida en lecciones paso a paso.
 
